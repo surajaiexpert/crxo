@@ -20,3 +20,16 @@ OK      matplotlib   version 3.11.2
 OK      plotly       version 7.1.0
 OK      streamlit    version 1.67.0
 OK      pulp         version 4.2.0
+
+
+py -3.12 -m venv .venv
+
+.venv\Scripts\activate
+
+python -m pip install --upgrade pip
+
+pip install -r requirements.txt
+
+python src/check_setup.py
+
+streamlit run app/streamlit_app.py
